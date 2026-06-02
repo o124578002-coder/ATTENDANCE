@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Attendance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📋 QR Attendance</h1>
+
+    <div class="controls">
+      <input type="text" id="className" placeholder="Enter Class Code e.g CS101">
+      <button onclick="startScanner()">Start Scanner</button>
+      <button onclick="exportCSV()">Export CSV</button>
+      <button onclick="clearData()">Clear Data</button>
+    </div>
+
+    <div id="reader" style="width: 100%; max-width: 400px;"></div>
+
+    <div id="result"></div>
+
+    <h3>Today's Scans:</h3>
+    <table id="attendanceTable">
+      <tr><th>Time</th><th>Student ID</th><th>Class</th></tr>
+    </table>
+  </div>
+
+  <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
